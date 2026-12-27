@@ -1,0 +1,125 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f2f2;
+    color: #282829;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: white;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+h1 {
+    color: #b92b27;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Login and Signup Buttons */
+#login {
+    background-color: white;
+    color: #2e69ff;
+    border: 1px solid #2e69ff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+#signup {
+    background-color: #2e69ff;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Input Fields */
+input {
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #b92b27;
+}
+
+/* Main Content */
+main {
+    max-width: 750px;
+    margin: 25px auto;
+}
+
+/* Each Question */
+main p {
+    margin: 15px 0;
+    color: #555;
+}
+
+.follow {
+    color: #2e69ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.follow:hover {
+    text-decoration: underline;
+}
+
+/* Questions */
+h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+    color: #282829;
+}
+
+/* Action Buttons */
+button {
+    cursor: pointer;
+}
+
+main button {
+    background-color: #f7f7f8;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-right: 8px;
+}
+
+main button:hover {
+    background-color: #e5e5e5;
+}
+
+/* Horizontal Line */
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
